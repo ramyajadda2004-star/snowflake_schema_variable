@@ -1,0 +1,1 @@
+# snowflake_schema_variable
